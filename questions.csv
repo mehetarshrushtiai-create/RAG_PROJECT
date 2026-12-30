@@ -1,0 +1,16 @@
+question,source,page
+How many attention heads does the Transformer use?,transformer.pdf,5
+How does the Transformer encode word positions?,transformer.pdf,6
+Which optimizer was used to train the Transformer?,transformer.pdf,7
+What value of label smoothing was used?,transformer.pdf,8
+What does BERT stand for?,bert.pdf,1
+What percentage of tokens does BERT mask during pre-training?,bert.pdf,4
+What is the next sentence prediction task?,bert.pdf,4
+How many parameters does GPT-3 have?,gpt3.pdf,1
+What is the difference between zero-shot and one-shot and few-shot?,gpt3.pdf,7
+What are parametric and non-parametric memory in RAG?,rag.pdf,1
+How do RAG-Sequence and RAG-Token differ?,rag.pdf,3
+Which retriever does RAG use?,rag.pdf,3
+How big are the Wikipedia chunks used by RAG?,rag.pdf,4
+What is the text-to-text framework?,t5.pdf,1
+What is the C4 dataset?,t5.pdf,6
